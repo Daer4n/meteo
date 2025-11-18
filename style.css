@@ -1,0 +1,65 @@
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: aliceblue;
+	color: #101626;
+	/* color: black; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 20px;
+	min-height: 95vh;
+}
+
+.app {
+	width: 360px;
+	max-width: 95vh;
+}
+
+h1 {
+	margin: 0 0 10px 10px;
+	font-size: 1.5rem;
+}
+
+.status {
+	font-size: 0.9rem;
+	color: slategray;
+	margin: 0 0 8px 10px;
+}
+
+.status.error {
+	color: red;
+}
+
+.card {
+	background: white;
+	border-radius: 10px;
+	padding: 15px 15px;
+	box-shadow: 0 10px 30px rgba(50, 50, 50, 0.05);
+}
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid whitesmoke;
+}
+
+.row:last-child {
+	border-bottom: 0;
+}
+
+.label {
+	color: slategray;
+	font-size: 0.9rem;
+}
+
+.value {
+	font-weight: 700;
+}
+
+.value .small {
+	font-weight: 600;
+	font-size: 0.9rem;
+}
